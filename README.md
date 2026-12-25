@@ -25,8 +25,8 @@ A beautiful image gallery showcasing memories from Cursor Kenya events and meetu
 
 ```
 NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=dvehsjjmg
-CLOUDINARY_API_KEY=123576653697321
-CLOUDINARY_API_SECRET=gzqGegIfppvQR1SQ5bVX5khB7us
+CLOUDINARY_API_KEY=your-api-key
+CLOUDINARY_API_SECRET=your-api-secret
 CLOUDINARY_FOLDER=cursor-ke-memories
 ```
 
